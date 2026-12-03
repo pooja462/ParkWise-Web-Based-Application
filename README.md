@@ -68,7 +68,16 @@ ParkWise-Web-Based-Application/
 |-- .gitignore
 |-- README.md
 
+### Backend Configuration
 
+1. Navigate to the backend resources directory.
+2. Copy `application-example.properties`.
+3. Rename the copied file to `application.properties`.
+4. Update the PostgreSQL database name, username, and password.
+5. Configure your own JWT secret and admin credentials.
+6. Start the Spring Boot backend.
+
+**Note:** Never commit personal database credentials, admin passwords, or JWT secrets to GitHub.
 ## Installation and Setup
 
 ### Prerequisites
