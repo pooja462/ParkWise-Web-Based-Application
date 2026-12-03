@@ -37,7 +37,7 @@ Users can book available parking slots, manage their bookings, scan QR codes for
 
 The application uses a full-stack architecture in which the React frontend communicates with the Spring Boot backend through REST APIs. PostgreSQL is used to store application data.
 
-
+```text
 React.js Frontend
        |
        | REST APIs
@@ -50,7 +50,7 @@ Spring Boot Backend
 
 
 ## Project Structure
-
+```text
 
 ParkWise-Web-Based-Application/
 |
