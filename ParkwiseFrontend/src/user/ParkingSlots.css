@@ -1,0 +1,24 @@
+/* Smart Parking Recommendation */
+
+.recommended-label {
+  display: inline-block;
+  margin-top: 9px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #fff3cd;
+  color: #856404;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid #f0d778;
+}
+
+.uo-slot-card.recommended-slot {
+  border: 2px solid #e0a800;
+  box-shadow: 0 5px 20px rgba(224, 168, 0, 0.18);
+  position: relative;
+}
+
+.uo-slot-card.recommended-slot:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(224, 168, 0, 0.25);
+}

@@ -1,0 +1,29 @@
+
+.uo-qr-section {
+  margin-top: 22px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.uo-qr-section h4 {
+  margin-bottom: 14px;
+}
+
+.uo-qr-image {
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+  display: block;
+  margin: 12px auto;
+  padding: 8px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.uo-qr-error {
+  color: #dc2626;
+}
