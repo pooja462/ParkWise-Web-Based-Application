@@ -60,7 +60,7 @@
 
 # |---|---|
 
-# | Frontend | React.js, Vite, JavaScript, JXS, CSS |
+# | Frontend | React.js, Vite, JavaScript, JSX, CSS |
 
 # | Backend | Java 17, Spring Boot |
 
