@@ -135,7 +135,8 @@ public class SecurityConfig {
 
         configuration.setAllowedOrigins(List.of(
                 "http://localhost:5178",
-                "http://localhost:5179"
+                "http://localhost:5179",
+             "https://parkwise-frontend-live.onrender.com"
         ));
 
         configuration.setAllowedMethods(List.of(
